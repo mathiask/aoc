@@ -47,3 +47,7 @@ day2 =: > {. LF cut fread '~/u/advent_of_code/2026/day02.txt'
 
 NB. f2 day2
 NB. 3600
+
+f2b =: [: f2 ] /: 'rvbgyo'&i.
+NB. f2b day2
+NB. 5911
