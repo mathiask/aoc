@@ -1,7 +1,7 @@
 NB. see https://adventofcode.com/2026/day/1
 
-NB. 1.1
-NB. ---
+NB. Day 1
+NB. -----
 ex1 =: ". &> cutLF 0 : 0
 57
 57
@@ -29,20 +29,21 @@ ex1 =: ". &> cutLF 0 : 0
 NB. product over; find the top 3 graded down key counts
 f1 =: [:*/(3.{.[:\:#/.~){~.
 day1 =: ". &> LF cut fread '~/u/advent_of_code/2026/day01.txt'
+NB. f1 day1
 NB. 281965740
 
-f1 day1
 f1b =: [:*/(_3.{.[:\:#/.~){~.
+NB. f1b day1
 NB. 143638748
 
-NB. -------------------------------------------------
+NB. ----------------------------------------------------------------------
 
-NB. 2
-NB. -
+NB. Day 2
+NB. ------
 
-f2 =: (+/ + 6*+/@(0&=)) @ ([: 6&|@-/"1 ] ,. 0, }:) @ (p&i.)
+f2 =: (+/ + 6*+/@(0&=)) @ ([: 6&|@-/"1 ] ,. 0, }:) @ ('roygbv'&i.)
 
-NB. day2 =: fread '//wsl$/Debian/home/mathias/u/aoc/2026/day02.txt'
-day2 =: fread '~/u/aoc/2026/day02.txt'
+day2 =: > {. LF cut fread '~/u/advent_of_code/2026/day02.txt'
 
-
+NB. f2 day2
+NB. 3600
