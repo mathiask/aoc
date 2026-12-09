@@ -61,8 +61,8 @@ f8a =: >@{: (] , [: |. ] { ~ [ <:@+ [: i. [) >@{.
 f8b =: ([ $: ([: f8a ]) ; >:@>@{:@])^:([ > #@>@{.@])
 f8 =: ({.@[ <:@+ i.@>@{:@[) {  [: >@{. +/@[ f2 ] ; <@1:
 
-NB. 40 8 f8 s
-NB. ebbedeac
+NB. 60 8 f8 s
+NB. dceacbed
 
 NB. 1391 16 f8 'gncqthjs'
 NB. gsqcjhtqgsjhtnct
