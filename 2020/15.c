@@ -13,15 +13,15 @@ long last(long top) {
 int main(int argc, char **argv) {
   long end;
   long n = 0;
-  
+
   if (argc < 3) {
     printf("USAGE: %s STEPS NUM1 NUM2 ...\n", *argv);
     return 1;
   }
- 
+
   for (; n < argc - 2; n++)
     a[n] = atol(argv[n + 2]);
-      
+
   end = atol(argv[1]);
 
   for (; n < end; n++) {

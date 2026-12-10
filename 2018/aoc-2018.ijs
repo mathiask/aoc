@@ -50,7 +50,7 @@ a (+./ . *.) a
 NB. ======================================================================
 
 NB. This translates to numpy as follows
-NB. 
+NB.
 NB. >>> in25=np.loadtxt('/Users/mathias/u/j/2018day25.txt', delimiter=',', dtype='int64')
 NB. >>> a3=np.array([1,-1,0,1,
 NB. ...    2,0,-1,0,
